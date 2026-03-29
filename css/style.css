@@ -1,0 +1,122 @@
+/* common css start */
+
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+ul,ol{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+/* common css end */
+
+/* service part start */
+
+#services{ padding: 100px 0;
+    background: papayawhip;
+}
+
+.servicesboxes{
+    display: flex;
+    justify-content: space-between;
+}
+
+.item{
+    padding: 23px;
+    width: 23%;
+    background: rgb(239, 212, 184);
+}
+
+.item h3{ font-size: 20px;
+    padding: 25px 0;
+}
+
+.item p{
+    line-height: 28px;
+}
+
+/* services part end */
+
+/* ressume start */
+
+#resume{
+    padding: 40px 0;
+    background: papayawhip;
+}
+
+#resume h2{
+    text-align: center;
+    font-size: 40px;
+    padding-bottom: 75px;
+}
+
+.resumeflexpart{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.edu h3{font-size: 30px;}
+
+.edu h4{ padding: 20px 0;
+    font-size: 25px;
+}
+
+.edu h5{ color: gray;
+    padding: 10px 0;
+    font-size: 23px;
+    
+}
+
+.edu p{ color: rgb(99, 99, 99);
+    width: 400px;
+    line-height: 20px;
+    border-bottom: 1px black solid;
+}
+
+
+.exp h3{font-size: 30px;}
+
+.exp h4{ padding: 20px 0;
+    font-size: 25px;
+}
+
+.exp h5{ color: gray;
+    padding: 10px 0;
+    font-size: 23px;
+    
+}
+
+.exp p{ color: rgb(99, 99, 99);
+    width: 400px;
+    line-height: 20px;
+    border-bottom: 1px black solid;
+}
+.button{ padding: 80px 0;
+       text-align: center;
+}
+
+
+.button a{
+    color: white;
+    background: burlywood;
+    padding: 25px 15px;
+    border-radius: 5px;
+    
+}
+
+.button a:hover{
+    background: rgb(227, 165, 148);
+border: 2px solid burlywood;
+}
